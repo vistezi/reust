@@ -1,0 +1,388 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: #5c4728; /* Общий фон как на макете */
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Основной контейнер-карточка */
+.landing-container {
+    width: 100%;
+    max-width: 1200px;
+    height: 650px;
+    display: flex;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+    overflow: hidden;
+    position: relative;
+}
+
+/* Левая сторона (Оливковый фон) */
+.left-side {
+    flex: 1.1;
+    background: radial-gradient(circle at 30% 30%, #524d35 0%, #2f2c1e 100%);
+    position: relative;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Логотип */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #ffffff;
+    z-index: 10;
+}
+.logo-icon {
+    border: 2px solid #ffffff;
+    padding: 4px 8px;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    line-height: 1.1;
+    text-align: center;
+}
+.logo-text {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    line-height: 1;
+}
+.logo-text span {
+    font-size: 9px;
+    font-weight: 300;
+    letter-spacing: 1px;
+    opacity: 0.7;
+}
+
+/* Демонстрация блюд и их абсолютное позиционирование */
+.food-showcase {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+}
+.food-showcase img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+}
+
+.main-dish {
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    top: 12%;
+    left: 10%;
+    z-index: 3;
+}
+.side-dish-1 {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    top: 30%;
+    right: 40px;
+    z-index: 4;
+}
+.side-dish-2 {
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    bottom: -10px;
+    left: 30%;
+    z-index: 5;
+}
+
+/* Социальные ссылки */
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 10;
+}
+.social-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+    opacity: 0.5;
+    transition: 0.3s;
+    width: 24px;
+    height: 24px;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.social-links a:hover {
+    opacity: 1;
+    background-color: rgba(255,255,255,0.1);
+}
+
+/* Правая сторона (Темная текстура) */
+.right-side {
+    flex: 0.9;
+    background: #191919;
+    position: relative;
+    padding: 40px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Навигационная панель */
+.navbar {
+    position: absolute;
+    top: 40px;
+    left: 0;
+    width: 100%;
+    padding: 0 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 10px 20px;
+}
+.nav-menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.6;
+    transition: 0.3s;
+}
+.nav-menu a:hover, .nav-menu a.active {
+    opacity: 1;
+}
+.search-icon {
+    color: #ffffff;
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+/* Главный текст */
+.hero-content {
+    color: #ffffff;
+    margin-top: 40px;
+}
+.subtitle {
+    font-size: 24px;
+    font-weight: 300;
+    display: block;
+    margin-bottom: -5px;
+}
+.main-title {
+    font-size: 56px;
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 0.9;
+    letter-spacing: -1px;
+    margin-bottom: 20px;
+}
+.description {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #aaaaaa;
+    max-width: 340px;
+    margin-bottom: 30px;
+}
+.btn-start {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    border: 1px solid #ffffff;
+    padding: 12px 40px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+.btn-start:hover {
+    background-color: #ffffff;
+    color: #191919;
+}
+
+/* Служебные элементы по бокам */
+.side-badge {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%) rotate(90deg);
+    transform-origin: right center;
+    color: rgba(255,255,255,0.2);
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+.pagination {
+    position: absolute;
+    bottom: 40px;
+    right: 60px;
+    color: rgba(255,255,255,0.4);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* Адаптивность для мобильных экранов */
+@media (max-width: 900px) {
+    .landing-container {
+        flex-direction: column;
+        height: auto;
+    }
+    .left-side {
+        height: 450px;
+    }
+    .food-showcase {
+        overflow: hidden;
+    }
+    .main-dish { width: 140px; height: 140px; }
+    .side-dish-1 { width: 140px; height: 140px; }
+    .side-dish-2 { width: 180px; height: 180px; }
+    .right-side {
+        padding: 30px 30px;
+    }
+    .navbar {
+        position: relative;
+        top: 0;
+        padding: 0;
+        margin-bottom: 40px;
+    }
+    .nav-menu {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Изменение структуры для поддержки скролла */
+body {
+    background-color: #111111;
+    display: block; /* Убираем flex-центрирование body */
+    padding: 0;
+}
+
+/* Ограничиваем первый экран по высоте */
+.main-header {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: #5c4728;
+}
+
+/* Стили для новых контентных секций */
+.content-section {
+    padding: 100px 20px;
+    background-color: #ffffff;
+    color: #191919;
+    display: flex;
+    justify-content: center;
+}
+
+/* Темный вариант секции для контраста */
+.content-section.dark-bg {
+    background-color: #191919;
+    color: #ffffff;
+}
+
+.section-container {
+    width: 100%;
+    max-width: 1200px;
+    text-align: center;
+}
+
+.section-subtitle {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    opacity: 0.6;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.section-title {
+    font-size: 36px;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+    letter-spacing: 1px;
+}
+
+/* Стили сетки команды */
+.team-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.team-card {
+    background: #f9f9f9;
+    padding: 30px;
+    width: 250px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+.dark-bg .team-card {
+    background: #222222;
+}
+.team-img-placeholder {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+/* Стили сетки галереи */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+.gallery-item {
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 4px;
+    transition: transform 0.3s;
+}
+.gallery-item:hover {
+    transform: scale(1.02);
+}
+
+/* Стили блога и контактов */
+.blog-post {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+    border-left: 3px solid #5c4728;
+    padding-left: 20px;
+}
+.post-date {
+    font-size: 12px;
+    opacity: 0.5;
+}
+.contact-info p {
+    font-size: 18px;
+    margin-bottom: 15px;
+}

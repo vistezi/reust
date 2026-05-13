@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIVAIA Restaurant</title>
+    <link rel="preconnect" href="googleapis.com">
+    <link rel="preconnect" href="gstatic.com" crossorigin>
+    <link href="googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Главный экран (Шапка сайта) -->
+    <header class="main-header" id="home">
+        <div class="landing-container">
+            
+            <!-- Левая сторона (Оливковая / Изображения) -->
+            <section class="left-side">
+                <div class="logo">
+                    <div class="logo-icon">VIX<br>XIX</div>
+                    <div class="logo-text">VIVAIA<br><span>RESTAURANT</span></div>
+                </div>
+
+                <div class="food-showcase">
+                    <div class="main-dish">
+                        <img src="pasta.jpg" alt="Черная паста">
+                    </div>
+                    <div class="side-dish-1">
+                        <img src="zakuc.jpg" alt="Закуска">
+                    </div>
+                    <div class="side-dish-2">
+                        <img src="rafioli.jpg" alt="Равиоли">
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <a href="#">Fb</a>
+                    <a href="#">In</a>
+                    <a href="#">Tw</a>
+                </div>
+            </section>
+
+            <!-- Правая сторона (Темная / Текст) -->
+            <section class="right-side">
+                <!-- Навигация с привязкой к ID -->
+                <nav class="navbar">
+                    <ul class="nav-menu">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#team">Our team</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                    <div class="search-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    </div>
+                </nav>
+
+                <div class="hero-content">
+                    <span class="subtitle">Yes!</span>
+                    <h1 class="main-title">we are<br>open!</h1>
+                    <p class="description">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                    </p>
+                    <a href="#gallery" class="btn-start">Start now</a>
+                </div>
+
+                <div class="side-badge">#FREEHOMEDELIVERY</div>
+                <div class="pagination">01</div>
+            </section>
+
+        </div>
+    </header>
+
+    <!-- Блок: НАША КОМАНДА -->
+    <section class="content-section" id="team">
+        <div class="section-container">
+            <span class="section-subtitle">Профессионалы</span>
+            <h2 class="section-title">Our Team</h2>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-img-placeholder">👨‍🍳</div>
+                    <h3>Мелстрой друн</h3>
+                    <p>Шеф-повар</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-img-placeholder">👩‍🍳</div>
+                    <h3>pible</h3>
+                    <p>Су-шеф</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок: ГАЛЕРЕЯ -->
+    <section class="content-section dark-bg" id="gallery">
+        <div class="section-container">
+            <span class="section-subtitle">Атмосфера</span>
+            <h2 class="section-title">Gallery</h2>
+            <img src="atmosfer.avif">
+            <div class="gallery-grid">
+                <div class="gallery-item" style="background-image: url('https://unsplash.com/photos/empty-table-and-chairs-inside-building-ZgREXhl8ER0')"></div>
+                <div class="gallery-item" style="background-image: url('https://unsplash.com/photos/group-of-people-inside-the-restaurant-yhn4okt6ci0')"></div>
+                <div class="gallery-item" style="background-image: url('https://unsplash.com/photos/a-table-topped-with-bowls-of-food-and-plates-of-food-Fi862cYmaHA')"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок: БЛОГ -->
+    <section class="content-section" id="blog">
+        <div class="section-container">
+            <span class="section-subtitle">Новости</span>
+            <h2 class="section-title">Our Blog</h2>
+            <div class="blog-container">
+                <article class="blog-post">
+                    <span class="post-date">12 Мая 2026</span>
+                    <h3>Секреты приготовления идеальной пасты</h3>
+                    <p>Шеф-повар делится тонкостями выбора муки и времени варки теста аль денте...</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок: КОНТАКТЫ -->
+    <section class="content-section dark-bg" id="contact">
+        <div class="section-container">
+            <span class="section-subtitle">Ждем вас</span>
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-info">
+                <p>📍 Улица вон там</p>
+                <p>📞 +67 (676767) 67</p>
+                <p>⏰ Ежедневно: сутра — дотогда</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html
